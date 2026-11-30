@@ -10,14 +10,14 @@ export EDITOR="$VISUAL"
 
 export HOMEBREW_NO_ENV_HINTS=1
 
-# Empty value skips fzf's Ctrl-R binding; atuin owns it
-FZF_CTRL_R_COMMAND= source <(fzf --zsh)
-
 # Shell completions
 eval "$(mise activate zsh)"
 eval "$(uv generate-shell-completion zsh)"
 eval "$(zoxide init zsh --cmd cd)"
 eval "$(atuin init zsh)"
+
+# Empty value skips fzf's Ctrl-R binding; atuin owns it
+FZF_CTRL_R_COMMAND= source <(fzf --zsh)
 
 # Shell customizations (aliases, functions, envs)
 for file in "$HOME/.shell"/*.zsh; do
