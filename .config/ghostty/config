@@ -8,7 +8,10 @@ window-padding-balance = equal
 
 theme = dark:Catppuccin Macchiato,light:Catppuccin Latte
 # font-family = CaskaydiaCove Nerd Font Mono
-font-family = IoskeleyMonoTerm Nerd Font Mono
+# font-family = IoskeleyMonoTerm Nerd Font Mono
+font-family = OpenMono Nerd
+font-feature = cv01
+font-feature = cv04
 font-size = 18
 adjust-cell-width = -10%
 
