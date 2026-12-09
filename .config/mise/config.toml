@@ -29,28 +29,36 @@ uv = "0.13"
 zoxide = "latest"
 opencode = "2"
 zig = "0.17"
+cloudflared = "latest"
+sqlite = "latest"
+ty = "latest"
 
 [bootstrap.packages]
-"brew:cocoapods" = "latest"
-"brew:colima" = "latest"
-"brew:ffmpeg" = "latest"
-"brew:gcc" = "latest"
-"brew:ghostscript" = "latest"
-"brew:grep" = "latest"
-"brew:hf" = "latest"
-"brew:htop" = "latest"
-"brew:mole" = "latest"
-"brew:mosh" = "latest"
-"brew:mupdf" = "latest"
-"brew:oniguruma" = "latest"
-"brew:openssl@3" = "latest"
-"brew:pipx" = "latest"
-"brew:python@3.14" = "latest"
-"brew:sl" = "latest"
-"brew:tree" = "latest"
-"brew:vhs" = "latest"
-"brew:watchman" = "latest"
-"brew:webp" = "latest"
+"brew:cocoapods" = { version = "latest", os = "macos" }
+"brew:colima" = { version = "latest", os = "macos" }
+"brew:ffmpeg" = { version = "latest", os = "macos" }
+"brew:gcc" = { version = "latest", os = "macos" }
+"brew:ghostscript" = { version = "latest", os = "macos" }
+"brew:grep" = { version = "latest", os = "macos" }
+"brew:hf" = { version = "latest", os = "macos" }
+"brew:htop" = { version = "latest", os = "macos" }
+"brew:mole" = { version = "latest", os = "macos" }
+"brew:mosh" = { version = "latest", os = "macos" }
+"brew:mupdf" = { version = "latest", os = "macos" }
+"brew:oniguruma" = { version = "latest", os = "macos" }
+"brew:openssl@3" = { version = "latest", os = "macos" }
+"brew:pipx" = { version = "latest", os = "macos" }
+"brew:python@3.14" = { version = "latest", os = "macos" }
+"brew:sl" = { version = "latest", os = "macos" }
+"brew:tree" = { version = "latest", os = "macos" }
+"brew:vhs" = { version = "latest", os = "macos" }
+"brew:watchman" = { version = "latest", os = "macos" }
+"brew:webp" = { version = "latest", os = "macos" }
+# On Ubuntu systems, unzip and the c compiler are often missing,
+# which may result in lazyvim erroring all the time because
+# it cannot compile and install the declared plugins.
+"apt:build-essential" = { version = "latest", os = "linux" }
+"apt:unzip" = { version = "latest", os = "linux" }
 
 [tasks.link-claude-skills]
 description = "Symlink every skill in ~/.agents/skills into ~/.claude/skills"

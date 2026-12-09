@@ -33,6 +33,8 @@ return {
                         },
                     },
                 },
+                -- let mason use mise's ty install instead of installing its own
+                ty = { mason = false },
             },
         },
     },
@@ -155,7 +157,8 @@ return {
                             return require("noice").api.status.mode.get()
                         end,
                         cond = function()
-                            return package.loaded["noice"] and require("noice").api.status.mode.has()
+                            return package.loaded["noice"]
+                                and require("noice").api.status.mode.has()
                         end,
                     },
                     "location",
