@@ -12,12 +12,19 @@ Lead with the core point. Ask a question only when you need my decision or appro
 
 ## Tooling
 
-- Use pnpm, not npm. Write scripts in TypeScript.
+- Use pnpm, not npm.
+- In TypeScript projects, write scripts in TypeScript, not JavaScript `.mjs` files.
 
 ## Style
 
 - Never emojis in code. No em dashes - use hyphens or colons instead.
 - Comment only code whose purpose or reasoning isn't clear from reading it.
+
+## Documentation
+
+- Write docs and doc comments for exported APIs as if they were public developer documentation: idiomatic, readable and well explained.
+- Use plain words and short sentences. Avoid jargon and overuse of semicolons.
+- Give new or changed variables, functions and types idiomatic names for the project's language.
 
 ## Formatting responses
 

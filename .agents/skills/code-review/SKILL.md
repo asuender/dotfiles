@@ -69,6 +69,14 @@ Flag and, when asked, remove:
 - Keep the fix proportional to the problem.
 - Do not add architecture, docs, or comments unless they remove ambiguity for future readers.
 
+Look for simplifications that result in net less code:
+
+- Validation that repeats an earlier check, or guards against an error that is acceptable downstream.
+- Overly general functions and single-use helpers.
+- Redundant or low-value tests.
+
+There may be nothing to simplify. If so, say so.
+
 ## Output Format
 
 Start with a verdict:

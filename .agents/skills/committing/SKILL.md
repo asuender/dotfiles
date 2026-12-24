@@ -8,6 +8,10 @@ description: >
 
 Write commit messages terse and exact while following the Conventional Commits format. No fluff.
 
+## Splitting work
+
+Split larger work into commits that build on each other. Each one should be a working, reviewable step: not trivially small, and not one mega commit.
+
 ## Rules
 
 **Subject line:**
