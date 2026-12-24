@@ -1,5 +1,0 @@
-{
-  "model": "openai-codex/gpt-6-luna",
-  "thinking": "low",
-  "tools": ["read", "grep", "find", "ls", "bash", "edit", "write"]
-}

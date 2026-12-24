@@ -39,6 +39,17 @@
       "sourceUrl": "https://github.com/humanlayer/skills.git",
       "updatedAt": "2026-11-24T07:28:28.850Z"
     },
+    "domain-modeling": {
+      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+      "installedAt": "2026-12-24T09:56:00.015Z",
+      "pluginName": "mattpocock-skills",
+      "skillFolderHash": "90d03a77a5adb39531a69455cbf1f9bf7ef4fcd1",
+      "skillPath": "skills/engineering/domain-modeling/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-12-24T09:56:00.015Z"
+    },
     "fframes-video": {
       "installedAt": "2026-10-17T14:07:29.960Z",
       "skillFolderHash": "",
@@ -48,16 +59,6 @@
       "sourceUrl": "https://fframes.studio/.well-known/agent-skills/fframes-video/SKILL.md",
       "updatedAt": "2026-10-20T13:41:36.553Z",
       "wellKnownDigest": "sha256:5983f4e6bffdb0811928335c7e2bcf9e332eb728f723ef25f42d5e00dbbbe64d"
-    },
-    "grill-me": {
-      "installedAt": "2026-08-19T06:24:39.638Z",
-      "pluginName": "mattpocock-skills",
-      "skillFolderHash": "3df14e2d3a89459bf300614be9247e3ce74798f8",
-      "skillPath": "skills/productivity/grill-me/SKILL.md",
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-08-19T06:24:39.638Z"
     },
     "grill-with-docs": {
       "installedAt": "2026-08-19T06:24:39.636Z",
@@ -117,15 +118,6 @@
       "sourceUrl": "https://github.com/humanlayer/skills.git",
       "updatedAt": "2026-11-24T07:28:28.853Z"
     },
-    "test-audit": {
-      "installedAt": "2026-09-29T09:41:40.761Z",
-      "skillFolderHash": "82367863dec20b463d0c361d0c754c728bed5827",
-      "skillPath": ".agents/skills/test-audit/SKILL.md",
-      "source": "openclaw/openclaw",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/openclaw/openclaw.git",
-      "updatedAt": "2026-10-20T13:42:41.511Z"
-    },
     "visual-pr": {
       "commit": "4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329",
       "installedAt": "2026-11-24T07:28:28.854Z",
@@ -135,15 +127,6 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/humanlayer/skills.git",
       "updatedAt": "2026-11-24T07:28:28.854Z"
-    },
-    "writing-style": {
-      "installedAt": "2026-11-01T13:32:31.067Z",
-      "skillFolderHash": "2c710c09d929ae972c079919eba5917094a9abbb",
-      "skillPath": ".agents/skills/writing-style/SKILL.md",
-      "source": "pydantic/monty",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/pydantic/monty.git",
-      "updatedAt": "2026-11-01T13:32:31.067Z"
     }
   },
   "version": 3
