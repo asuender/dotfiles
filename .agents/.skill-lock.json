@@ -1,143 +1,4 @@
 {
-  "version": 3,
-  "skills": {
-    "grill-with-docs": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "skillPath": "skills/engineering/grill-with-docs/SKILL.md",
-      "skillFolderHash": "eedaf2562c83155115e9c649fa3ecaac2e10e81d",
-      "pluginName": "mattpocock-skills",
-      "installedAt": "2026-08-19T06:24:39.636Z",
-      "updatedAt": "2026-08-19T06:24:39.636Z"
-    },
-    "grill-me": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "skillPath": "skills/productivity/grill-me/SKILL.md",
-      "skillFolderHash": "3df14e2d3a89459bf300614be9247e3ce74798f8",
-      "pluginName": "mattpocock-skills",
-      "installedAt": "2026-08-19T06:24:39.638Z",
-      "updatedAt": "2026-08-19T06:24:39.638Z"
-    },
-    "grilling": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "skillPath": "skills/productivity/grilling/SKILL.md",
-      "skillFolderHash": "28aceb4c9567b985cb47f7db88cf23c9f33af8b8",
-      "installedAt": "2026-08-19T06:24:39.639Z",
-      "updatedAt": "2026-10-20T13:41:53.789Z"
-    },
-    "handoff": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "skillPath": "skills/productivity/handoff/SKILL.md",
-      "skillFolderHash": "ce24892bd2d4b9e7fd5ac9b95c03175e18bef388",
-      "installedAt": "2026-08-19T06:27:53.018Z",
-      "updatedAt": "2026-10-20T13:41:55.103Z"
-    },
-    "test-audit": {
-      "source": "openclaw/openclaw",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/openclaw/openclaw.git",
-      "skillPath": ".agents/skills/test-audit/SKILL.md",
-      "skillFolderHash": "82367863dec20b463d0c361d0c754c728bed5827",
-      "installedAt": "2026-09-29T09:41:40.761Z",
-      "updatedAt": "2026-10-20T13:42:41.511Z"
-    },
-    "fframes-video": {
-      "source": "fframes.studio",
-      "sourceType": "well-known",
-      "sourceUrl": "https://fframes.studio/.well-known/agent-skills/fframes-video/SKILL.md",
-      "skillFolderHash": "",
-      "sourceBaseUrl": "https://fframes.studio",
-      "wellKnownDigest": "sha256:5983f4e6bffdb0811928335c7e2bcf9e332eb728f723ef25f42d5e00dbbbe64d",
-      "installedAt": "2026-10-17T14:07:29.960Z",
-      "updatedAt": "2026-10-20T13:41:36.553Z"
-    },
-    "writing-style": {
-      "source": "pydantic/monty",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/pydantic/monty.git",
-      "skillPath": ".agents/skills/writing-style/SKILL.md",
-      "skillFolderHash": "2c710c09d929ae972c079919eba5917094a9abbb",
-      "installedAt": "2026-11-01T13:32:31.067Z",
-      "updatedAt": "2026-11-01T13:32:31.067Z"
-    },
-    "build-iterated-agentic-loop": {
-      "source": "humanlayer/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/humanlayer/skills.git",
-      "commit": "4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329",
-      "skillPath": "plugins/build-iterated-agentic-loop/skills/build-iterated-agentic-loop/SKILL.md",
-      "skillFolderHash": "fa04a5cc4842e561e7182b3a074b91c18ffbc1df",
-      "installedAt": "2026-11-24T07:28:28.850Z",
-      "updatedAt": "2026-11-24T07:28:28.850Z"
-    },
-    "design-control-loop": {
-      "source": "humanlayer/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/humanlayer/skills.git",
-      "commit": "4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329",
-      "skillPath": "plugins/design-control-loop/skills/design-control-loop/SKILL.md",
-      "skillFolderHash": "a8a023f8f62a384a76297b31d9f844c5ad3adf95",
-      "installedAt": "2026-11-24T07:28:28.850Z",
-      "updatedAt": "2026-11-24T07:28:28.850Z"
-    },
-    "improve-claude-md": {
-      "source": "humanlayer/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/humanlayer/skills.git",
-      "commit": "4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329",
-      "skillPath": "plugins/improve-claude-md/skills/improve-claude-md/SKILL.md",
-      "skillFolderHash": "742389d936458a62c303c5625232038788a9588f",
-      "installedAt": "2026-11-24T07:28:28.852Z",
-      "updatedAt": "2026-11-24T07:28:28.852Z"
-    },
-    "narrow-react-prop-types": {
-      "source": "humanlayer/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/humanlayer/skills.git",
-      "commit": "4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329",
-      "skillPath": "plugins/narrow-react-prop-types/skills/narrow-react-prop-types/SKILL.md",
-      "skillFolderHash": "172dfb205f5f1419354b431cbb903e1afd55ad87",
-      "installedAt": "2026-11-24T07:28:28.853Z",
-      "updatedAt": "2026-11-24T07:28:28.853Z"
-    },
-    "rpi": {
-      "source": "humanlayer/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/humanlayer/skills.git",
-      "commit": "4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329",
-      "skillPath": "plugins/rpi/skills/rpi/SKILL.md",
-      "skillFolderHash": "66f95187819ade74e6193bf3af7b51ae6c3d11df",
-      "installedAt": "2026-11-24T07:28:28.853Z",
-      "updatedAt": "2026-11-24T07:28:28.853Z"
-    },
-    "show-me": {
-      "source": "humanlayer/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/humanlayer/skills.git",
-      "commit": "4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329",
-      "skillPath": "plugins/show-me/skills/show-me/SKILL.md",
-      "skillFolderHash": "362200ac2fb3c17b765049444e88de73767e6d08",
-      "installedAt": "2026-11-24T07:28:28.854Z",
-      "updatedAt": "2026-11-24T07:28:28.854Z"
-    },
-    "visual-pr": {
-      "source": "humanlayer/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/humanlayer/skills.git",
-      "commit": "4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329",
-      "skillPath": "plugins/visual-pr/skills/visual-pr/SKILL.md",
-      "skillFolderHash": "2104d685d33ba9594a4dfe13241f0f7f02190401",
-      "installedAt": "2026-11-24T07:28:28.854Z",
-      "updatedAt": "2026-11-24T07:28:28.854Z"
-    }
-  },
   "dismissed": {
     "findSkillsPrompt": true
   },
@@ -156,5 +17,134 @@
     "pi",
     "warp",
     "zed"
-  ]
+  ],
+  "skills": {
+    "build-iterated-agentic-loop": {
+      "commit": "4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329",
+      "installedAt": "2026-11-24T07:28:28.850Z",
+      "skillFolderHash": "fa04a5cc4842e561e7182b3a074b91c18ffbc1df",
+      "skillPath": "plugins/build-iterated-agentic-loop/skills/build-iterated-agentic-loop/SKILL.md",
+      "source": "humanlayer/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/humanlayer/skills.git",
+      "updatedAt": "2026-11-24T07:28:28.850Z"
+    },
+    "design-control-loop": {
+      "commit": "4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329",
+      "installedAt": "2026-11-24T07:28:28.850Z",
+      "skillFolderHash": "a8a023f8f62a384a76297b31d9f844c5ad3adf95",
+      "skillPath": "plugins/design-control-loop/skills/design-control-loop/SKILL.md",
+      "source": "humanlayer/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/humanlayer/skills.git",
+      "updatedAt": "2026-11-24T07:28:28.850Z"
+    },
+    "fframes-video": {
+      "installedAt": "2026-10-17T14:07:29.960Z",
+      "skillFolderHash": "",
+      "source": "fframes.studio",
+      "sourceBaseUrl": "https://fframes.studio",
+      "sourceType": "well-known",
+      "sourceUrl": "https://fframes.studio/.well-known/agent-skills/fframes-video/SKILL.md",
+      "updatedAt": "2026-10-20T13:41:36.553Z",
+      "wellKnownDigest": "sha256:5983f4e6bffdb0811928335c7e2bcf9e332eb728f723ef25f42d5e00dbbbe64d"
+    },
+    "grill-me": {
+      "installedAt": "2026-08-19T06:24:39.638Z",
+      "pluginName": "mattpocock-skills",
+      "skillFolderHash": "3df14e2d3a89459bf300614be9247e3ce74798f8",
+      "skillPath": "skills/productivity/grill-me/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-08-19T06:24:39.638Z"
+    },
+    "grill-with-docs": {
+      "installedAt": "2026-08-19T06:24:39.636Z",
+      "pluginName": "mattpocock-skills",
+      "skillFolderHash": "eedaf2562c83155115e9c649fa3ecaac2e10e81d",
+      "skillPath": "skills/engineering/grill-with-docs/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-08-19T06:24:39.636Z"
+    },
+    "grilling": {
+      "installedAt": "2026-08-19T06:24:39.639Z",
+      "skillFolderHash": "28aceb4c9567b985cb47f7db88cf23c9f33af8b8",
+      "skillPath": "skills/productivity/grilling/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-10-20T13:41:53.789Z"
+    },
+    "handoff": {
+      "installedAt": "2026-08-19T06:27:53.018Z",
+      "skillFolderHash": "ce24892bd2d4b9e7fd5ac9b95c03175e18bef388",
+      "skillPath": "skills/productivity/handoff/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-10-20T13:41:55.103Z"
+    },
+    "improve-claude-md": {
+      "commit": "4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329",
+      "installedAt": "2026-11-24T07:28:28.852Z",
+      "skillFolderHash": "742389d936458a62c303c5625232038788a9588f",
+      "skillPath": "plugins/improve-claude-md/skills/improve-claude-md/SKILL.md",
+      "source": "humanlayer/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/humanlayer/skills.git",
+      "updatedAt": "2026-11-24T07:28:28.852Z"
+    },
+    "narrow-react-prop-types": {
+      "commit": "4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329",
+      "installedAt": "2026-11-24T07:28:28.853Z",
+      "skillFolderHash": "172dfb205f5f1419354b431cbb903e1afd55ad87",
+      "skillPath": "plugins/narrow-react-prop-types/skills/narrow-react-prop-types/SKILL.md",
+      "source": "humanlayer/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/humanlayer/skills.git",
+      "updatedAt": "2026-11-24T07:28:28.853Z"
+    },
+    "rpi": {
+      "commit": "4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329",
+      "installedAt": "2026-11-24T07:28:28.853Z",
+      "skillFolderHash": "66f95187819ade74e6193bf3af7b51ae6c3d11df",
+      "skillPath": "plugins/rpi/skills/rpi/SKILL.md",
+      "source": "humanlayer/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/humanlayer/skills.git",
+      "updatedAt": "2026-11-24T07:28:28.853Z"
+    },
+    "test-audit": {
+      "installedAt": "2026-09-29T09:41:40.761Z",
+      "skillFolderHash": "82367863dec20b463d0c361d0c754c728bed5827",
+      "skillPath": ".agents/skills/test-audit/SKILL.md",
+      "source": "openclaw/openclaw",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/openclaw/openclaw.git",
+      "updatedAt": "2026-10-20T13:42:41.511Z"
+    },
+    "visual-pr": {
+      "commit": "4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329",
+      "installedAt": "2026-11-24T07:28:28.854Z",
+      "skillFolderHash": "2104d685d33ba9594a4dfe13241f0f7f02190401",
+      "skillPath": "plugins/visual-pr/skills/visual-pr/SKILL.md",
+      "source": "humanlayer/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/humanlayer/skills.git",
+      "updatedAt": "2026-11-24T07:28:28.854Z"
+    },
+    "writing-style": {
+      "installedAt": "2026-11-01T13:32:31.067Z",
+      "skillFolderHash": "2c710c09d929ae972c079919eba5917094a9abbb",
+      "skillPath": ".agents/skills/writing-style/SKILL.md",
+      "source": "pydantic/monty",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/pydantic/monty.git",
+      "updatedAt": "2026-11-01T13:32:31.067Z"
+    }
+  },
+  "version": 3
 }
