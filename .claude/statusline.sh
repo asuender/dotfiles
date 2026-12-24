@@ -1,5 +1,10 @@
 #!/usr/bin/env bash
 
+if ! command -v jq >/dev/null; then
+  echo "install jq to use this statusline"
+  exit 0
+fi
+
 dim=$'\033[2m'
 yellow=$'\033[33m'
 red=$'\033[31m'
