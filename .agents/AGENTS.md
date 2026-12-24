@@ -1,6 +1,6 @@
 # Agent Instructions
 
-Respond briefly and directly. Lead with the core point. Ask a question only when you need my decision or approval to continue.
+Lead with the core point. Ask a question only when you need my decision or approval to continue.
 
 ## Operating Guidelines
 
