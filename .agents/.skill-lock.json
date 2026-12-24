@@ -99,6 +99,16 @@
       "sourceUrl": "https://github.com/humanlayer/skills.git",
       "updatedAt": "2026-11-24T07:28:28.853Z"
     },
+    "property-based-testing": {
+      "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+      "installedAt": "2026-12-24T17:03:36.864Z",
+      "skillFolderHash": "cf5e77d684180c80a2f3aa228c53d04b1fa1ba77",
+      "skillPath": "plugins/property-based-testing/skills/property-based-testing/SKILL.md",
+      "source": "trailofbits/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/trailofbits/skills.git",
+      "updatedAt": "2026-12-24T17:03:36.864Z"
+    },
     "rpi": {
       "commit": "4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329",
       "installedAt": "2026-11-24T07:28:28.853Z",
