@@ -49,11 +49,7 @@
   "theme": "auto",
   "cleanupPeriodDays": 365,
   "permissions": {
-    "deny": [
-      "Read(//**/.env)",
-      "Read(//**/.dev.vars)",
-      "Read(~/.ssh/**)"
-    ]
+    "deny": ["Read(//**/.env)", "Read(//**/.dev.vars)", "Read(~/.ssh/**)"]
   },
   "enabledPlugins": {
     "cloudflare@synced": false,
