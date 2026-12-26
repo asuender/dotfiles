@@ -1,26 +1,27 @@
+-- Personal plugin setup on top of LazyVim, with a quiet, TJ-DeVries-style UI.
 return {
-    {
-        "folke/tokyonight.nvim",
-        lazy = false,
-        priority = 1000,
-        opts = {},
-    },
+    { "LazyVim/LazyVim", opts = { colorscheme = "catppuccin-macchiato" } },
 
-    { "catppuccin/nvim", name = "catppuccin", priority = 1000 },
-
-    {
-        "LazyVim/LazyVim",
-        opts = {
-            -- colorscheme = "tokyonight-storm",
-            colorscheme = "catppuccin-macchiato",
-        },
-    },
+    -- plain tab line, plain command line
+    { "akinsho/bufferline.nvim", enabled = false },
+    { "folke/noice.nvim", enabled = false },
 
     {
         "neovim/nvim-lspconfig",
         opts = {
             inlay_hints = { enabled = false },
-            diagnostics = { virtual_text = false },
+            diagnostics = {
+                virtual_text = false,
+                -- plain letters in the left column instead of icons
+                signs = {
+                    text = {
+                        [vim.diagnostic.severity.ERROR] = "E",
+                        [vim.diagnostic.severity.WARN] = "W",
+                        [vim.diagnostic.severity.INFO] = "I",
+                        [vim.diagnostic.severity.HINT] = "H",
+                    },
+                },
+            },
             servers = {
                 vtsls = {
                     keys = {
@@ -35,15 +36,7 @@ return {
                 },
                 -- let mason use mise's ty install instead of installing its own
                 ty = { mason = false },
-            },
-        },
-    },
-
-    {
-        "folke/noice.nvim",
-        opts = {
-            lsp = {
-                hover = { silent = true },
+                nil_ls = { enabled = false },
             },
         },
     },
@@ -62,26 +55,15 @@ return {
             auto_close = true,
             restore = true,
         },
-        keys = {
-            {
-                "<leader>xx",
-                "<cmd>Trouble diagnostics toggle<cr>",
-                desc = "Toggle diagnostics (Trouble)",
-            },
-        },
     },
 
     {
         "folke/snacks.nvim",
         ---@type snacks.Config
         opts = {
-            dashboard = {
-                sections = {
-                    { section = "header" },
-                    { section = "keys", gap = 1, padding = 1 },
-                    { section = "startup" },
-                },
-            },
+            dashboard = { enabled = false },
+            indent = { enabled = false },
+            scroll = { enabled = false },
             picker = {
                 sources = {
                     files = { hidden = true },
@@ -108,28 +90,28 @@ return {
         },
         keys = {
             {
-                "ff",
+                "<leader>ff",
                 function()
                     Snacks.picker.files()
                 end,
                 desc = "Find files",
             },
             {
-                "fg",
+                "<leader>fg",
                 function()
                     Snacks.picker.grep()
                 end,
                 desc = "Grep files",
             },
             {
-                "fz",
+                "<leader>fz",
                 function()
                     Snacks.picker.grep()
                 end,
                 desc = "Fuzzy grep",
             },
             {
-                "fc",
+                "<leader>fc",
                 function()
                     Snacks.picker.grep_word()
                 end,
@@ -138,31 +120,44 @@ return {
         },
     },
 
+    -- completion menu rows: name, icon + type, source
     {
-        "numToStr/Comment.nvim",
+        "saghen/blink.cmp",
         opts = {
-            -- add any options here
+            completion = {
+                menu = {
+                    draw = {
+                        columns = {
+                            { "label", "label_description", gap = 1 },
+                            { "kind_icon", "kind" },
+                            { "source_name" },
+                        },
+                    },
+                },
+            },
         },
     },
 
+    -- edit directories like a buffer; "-" opens the parent directory
+    {
+        "stevearc/oil.nvim",
+        lazy = false,
+        opts = { view_options = { show_hidden = true } },
+        keys = { { "-", "<cmd>Oil<cr>", desc = "Open parent directory" } },
+    },
+
+    { "numToStr/Comment.nvim", opts = {} },
+
+    -- [mode] branch[diff]        file        [filetype][line:col]
     {
         "nvim-lualine/lualine.nvim",
-        dependencies = { "nvim-tree/nvim-web-devicons" },
         opts = {
+            options = { icons_enabled = false, section_separators = "", component_separators = "" },
             sections = {
-                lualine_c = { "filename" },
-                lualine_x = {
-                    {
-                        function()
-                            return require("noice").api.status.mode.get()
-                        end,
-                        cond = function()
-                            return package.loaded["noice"]
-                                and require("noice").api.status.mode.has()
-                        end,
-                    },
-                    "location",
-                },
+                lualine_a = { "mode" },
+                lualine_b = { "branch", "diff" },
+                lualine_c = { "%=", { "filename", path = 1 } },
+                lualine_x = { "filetype", "location" },
                 lualine_y = {},
                 lualine_z = {},
             },
