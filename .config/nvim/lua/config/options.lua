@@ -9,3 +9,9 @@ vim.opt.listchars = { tab = "  ", trail = "-", nbsp = "+" }
 
 -- Don't flash pending keys (e.g. "gk", from LazyVim's j/k mappings) in the bottom right
 vim.opt.showcmd = false
+
+-- Wrap long lines on screen (LazyVim turns this off by default)
+vim.opt.wrap = true
+
+-- Keep the indentation of the original line on wrapped lines
+vim.opt.breakindent = true
