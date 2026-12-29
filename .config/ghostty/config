@@ -6,7 +6,7 @@ window-padding-x = 10
 window-padding-color = background
 window-padding-balance = equal
 
-theme = dark:Catppuccin Macchiato,light:Catppuccin Latte
+theme = dark:Catppuccin Mocha,light:Catppuccin Latte
 # font-family = CaskaydiaCove Nerd Font Mono
 # font-family = IoskeleyMonoTerm Nerd Font Mono
 font-family = OpenMono Nerd

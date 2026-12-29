@@ -1,6 +1,6 @@
 -- Personal plugin setup on top of LazyVim, with a quiet, TJ-DeVries-style UI.
 return {
-    { "LazyVim/LazyVim", opts = { colorscheme = "catppuccin-macchiato" } },
+    { "LazyVim/LazyVim", opts = { colorscheme = "catppuccin-mocha" } },
 
     -- plain tab line, plain command line
     { "akinsho/bufferline.nvim", enabled = false },
@@ -152,7 +152,11 @@ return {
     {
         "nvim-lualine/lualine.nvim",
         opts = {
-            options = { icons_enabled = false, section_separators = "", component_separators = "" },
+            options = {
+                icons_enabled = false,
+                section_separators = "",
+                component_separators = "",
+            },
             sections = {
                 lualine_a = { "mode" },
                 lualine_b = { "branch", "diff" },
